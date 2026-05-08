@@ -1,0 +1,747 @@
+[
+  {
+    "config": {
+      "id": 1,
+      "hidden": 8,
+      "layers": 1,
+      "dropout": 0.0,
+      "lr": 0.001,
+      "batch": 128,
+      "optimizer": "Adam",
+      "epochs": 8,
+      "activation": "tanh",
+      "sequence_step": 4,
+      "purpose": "Small baseline, short sequence"
+    },
+    "elapsed_seconds": 2.21,
+    "results": {
+      "data": {
+        "train_samples": 3680,
+        "test_samples": 920,
+        "sequence_length": 45,
+        "sequence_step": 4,
+        "standardization": {
+          "train_mean": -6.115911960601807,
+          "train_std": 245.20274353027344
+        },
+        "train_class_distribution": {
+          "non_seizure_0": 1840,
+          "seizure_1": 1840
+        },
+        "test_class_distribution": {
+          "non_seizure_0": 460,
+          "seizure_1": 460
+        }
+      },
+      "train_loss_history": [
+        0.7027,
+        0.6974,
+        0.6938,
+        0.6878,
+        0.6736,
+        0.6204,
+        0.4781,
+        0.3612
+      ],
+      "train_final": {
+        "accuracy": 0.9245,
+        "sensitivity": 0.8728,
+        "specificity": 0.9761,
+        "f1": 0.9203,
+        "log_loss": 0.3318,
+        "confusion_matrix": {
+          "tn": 1796,
+          "fp": 44,
+          "fn": 234,
+          "tp": 1606
+        }
+      },
+      "test": {
+        "accuracy": 0.9261,
+        "sensitivity": 0.8826,
+        "specificity": 0.9696,
+        "f1": 0.9227,
+        "log_loss": 0.3286,
+        "confusion_matrix": {
+          "tn": 446,
+          "fp": 14,
+          "fn": 54,
+          "tp": 406
+        }
+      }
+    }
+  },
+  {
+    "config": {
+      "id": 2,
+      "hidden": 16,
+      "layers": 1,
+      "dropout": 0.0,
+      "lr": 0.001,
+      "batch": 128,
+      "optimizer": "Adam",
+      "epochs": 8,
+      "activation": "tanh",
+      "sequence_step": 4,
+      "purpose": "More units, short sequence"
+    },
+    "elapsed_seconds": 2.0,
+    "results": {
+      "data": {
+        "train_samples": 3680,
+        "test_samples": 920,
+        "sequence_length": 45,
+        "sequence_step": 4,
+        "standardization": {
+          "train_mean": -6.115911960601807,
+          "train_std": 245.20274353027344
+        },
+        "train_class_distribution": {
+          "non_seizure_0": 1840,
+          "seizure_1": 1840
+        },
+        "test_class_distribution": {
+          "non_seizure_0": 460,
+          "seizure_1": 460
+        }
+      },
+      "train_loss_history": [
+        0.6889,
+        0.6813,
+        0.6659,
+        0.6171,
+        0.5236,
+        0.4396,
+        0.3952,
+        0.2634
+      ],
+      "train_final": {
+        "accuracy": 0.9342,
+        "sensitivity": 0.9429,
+        "specificity": 0.9255,
+        "f1": 0.9348,
+        "log_loss": 0.2131,
+        "confusion_matrix": {
+          "tn": 1703,
+          "fp": 137,
+          "fn": 105,
+          "tp": 1735
+        }
+      },
+      "test": {
+        "accuracy": 0.9283,
+        "sensitivity": 0.9413,
+        "specificity": 0.9152,
+        "f1": 0.9292,
+        "log_loss": 0.227,
+        "confusion_matrix": {
+          "tn": 421,
+          "fp": 39,
+          "fn": 27,
+          "tp": 433
+        }
+      }
+    }
+  },
+  {
+    "config": {
+      "id": 3,
+      "hidden": 32,
+      "layers": 1,
+      "dropout": 0.0,
+      "lr": 0.001,
+      "batch": 128,
+      "optimizer": "Adam",
+      "epochs": 8,
+      "activation": "tanh",
+      "sequence_step": 4,
+      "purpose": "Larger hidden size"
+    },
+    "elapsed_seconds": 5.05,
+    "results": {
+      "data": {
+        "train_samples": 3680,
+        "test_samples": 920,
+        "sequence_length": 45,
+        "sequence_step": 4,
+        "standardization": {
+          "train_mean": -6.115911960601807,
+          "train_std": 245.20274353027344
+        },
+        "train_class_distribution": {
+          "non_seizure_0": 1840,
+          "seizure_1": 1840
+        },
+        "test_class_distribution": {
+          "non_seizure_0": 460,
+          "seizure_1": 460
+        }
+      },
+      "train_loss_history": [
+        0.6829,
+        0.6314,
+        0.514,
+        0.5057,
+        0.3259,
+        0.2323,
+        0.1649,
+        0.1303
+      ],
+      "train_final": {
+        "accuracy": 0.9603,
+        "sensitivity": 0.9864,
+        "specificity": 0.9342,
+        "f1": 0.9613,
+        "log_loss": 0.1339,
+        "confusion_matrix": {
+          "tn": 1719,
+          "fp": 121,
+          "fn": 25,
+          "tp": 1815
+        }
+      },
+      "test": {
+        "accuracy": 0.9446,
+        "sensitivity": 0.9848,
+        "specificity": 0.9043,
+        "f1": 0.9467,
+        "log_loss": 0.157,
+        "confusion_matrix": {
+          "tn": 416,
+          "fp": 44,
+          "fn": 7,
+          "tp": 453
+        }
+      }
+    }
+  },
+  {
+    "config": {
+      "id": 4,
+      "hidden": 16,
+      "layers": 1,
+      "dropout": 0.2,
+      "lr": 0.001,
+      "batch": 128,
+      "optimizer": "Adam",
+      "epochs": 10,
+      "activation": "tanh",
+      "sequence_step": 4,
+      "purpose": "Light dropout"
+    },
+    "elapsed_seconds": 2.24,
+    "results": {
+      "data": {
+        "train_samples": 3680,
+        "test_samples": 920,
+        "sequence_length": 45,
+        "sequence_step": 4,
+        "standardization": {
+          "train_mean": -6.115911960601807,
+          "train_std": 245.20274353027344
+        },
+        "train_class_distribution": {
+          "non_seizure_0": 1840,
+          "seizure_1": 1840
+        },
+        "test_class_distribution": {
+          "non_seizure_0": 460,
+          "seizure_1": 460
+        }
+      },
+      "train_loss_history": [
+        0.6963,
+        0.6933,
+        0.6855,
+        0.6029,
+        0.5633,
+        0.3934,
+        0.3651,
+        0.4765,
+        0.3345,
+        0.2596
+      ],
+      "train_final": {
+        "accuracy": 0.9239,
+        "sensitivity": 0.8734,
+        "specificity": 0.9745,
+        "f1": 0.9199,
+        "log_loss": 0.2543,
+        "confusion_matrix": {
+          "tn": 1793,
+          "fp": 47,
+          "fn": 233,
+          "tp": 1607
+        }
+      },
+      "test": {
+        "accuracy": 0.9261,
+        "sensitivity": 0.8826,
+        "specificity": 0.9696,
+        "f1": 0.9227,
+        "log_loss": 0.2494,
+        "confusion_matrix": {
+          "tn": 446,
+          "fp": 14,
+          "fn": 54,
+          "tp": 406
+        }
+      }
+    }
+  },
+  {
+    "config": {
+      "id": 5,
+      "hidden": 16,
+      "layers": 1,
+      "dropout": 0.4,
+      "lr": 0.001,
+      "batch": 128,
+      "optimizer": "Adam",
+      "epochs": 10,
+      "activation": "tanh",
+      "sequence_step": 4,
+      "purpose": "Heavier dropout"
+    },
+    "elapsed_seconds": 2.07,
+    "results": {
+      "data": {
+        "train_samples": 3680,
+        "test_samples": 920,
+        "sequence_length": 45,
+        "sequence_step": 4,
+        "standardization": {
+          "train_mean": -6.115911960601807,
+          "train_std": 245.20274353027344
+        },
+        "train_class_distribution": {
+          "non_seizure_0": 1840,
+          "seizure_1": 1840
+        },
+        "test_class_distribution": {
+          "non_seizure_0": 460,
+          "seizure_1": 460
+        }
+      },
+      "train_loss_history": [
+        0.7074,
+        0.6986,
+        0.6958,
+        0.6923,
+        0.6801,
+        0.6554,
+        0.4663,
+        0.3752,
+        0.2783,
+        0.2636
+      ],
+      "train_final": {
+        "accuracy": 0.9239,
+        "sensitivity": 0.8783,
+        "specificity": 0.9696,
+        "f1": 0.9203,
+        "log_loss": 0.2293,
+        "confusion_matrix": {
+          "tn": 1784,
+          "fp": 56,
+          "fn": 224,
+          "tp": 1616
+        }
+      },
+      "test": {
+        "accuracy": 0.9185,
+        "sensitivity": 0.8761,
+        "specificity": 0.9609,
+        "f1": 0.9149,
+        "log_loss": 0.2375,
+        "confusion_matrix": {
+          "tn": 442,
+          "fp": 18,
+          "fn": 57,
+          "tp": 403
+        }
+      }
+    }
+  },
+  {
+    "config": {
+      "id": 6,
+      "hidden": 16,
+      "layers": 1,
+      "dropout": 0.2,
+      "lr": 0.0005,
+      "batch": 128,
+      "optimizer": "Adam",
+      "epochs": 12,
+      "activation": "tanh",
+      "sequence_step": 2,
+      "purpose": "Longer sequence, lower LR"
+    },
+    "elapsed_seconds": 3.99,
+    "results": {
+      "data": {
+        "train_samples": 3680,
+        "test_samples": 920,
+        "sequence_length": 89,
+        "sequence_step": 2,
+        "standardization": {
+          "train_mean": -6.002750873565674,
+          "train_std": 245.2589569091797
+        },
+        "train_class_distribution": {
+          "non_seizure_0": 1840,
+          "seizure_1": 1840
+        },
+        "test_class_distribution": {
+          "non_seizure_0": 460,
+          "seizure_1": 460
+        }
+      },
+      "train_loss_history": [
+        0.7036,
+        0.6929,
+        0.6884,
+        0.6836,
+        0.6779,
+        0.6651,
+        0.636,
+        0.5822,
+        0.486,
+        0.4204,
+        0.3758,
+        0.438
+      ],
+      "train_final": {
+        "accuracy": 0.9033,
+        "sensitivity": 0.8408,
+        "specificity": 0.9658,
+        "f1": 0.8968,
+        "log_loss": 0.3729,
+        "confusion_matrix": {
+          "tn": 1777,
+          "fp": 63,
+          "fn": 293,
+          "tp": 1547
+        }
+      },
+      "test": {
+        "accuracy": 0.9033,
+        "sensitivity": 0.8522,
+        "specificity": 0.9543,
+        "f1": 0.8981,
+        "log_loss": 0.3669,
+        "confusion_matrix": {
+          "tn": 439,
+          "fp": 21,
+          "fn": 68,
+          "tp": 392
+        }
+      }
+    }
+  },
+  {
+    "config": {
+      "id": 7,
+      "hidden": 32,
+      "layers": 1,
+      "dropout": 0.2,
+      "lr": 0.0005,
+      "batch": 128,
+      "optimizer": "Adam",
+      "epochs": 12,
+      "activation": "tanh",
+      "sequence_step": 2,
+      "purpose": "More units, longer sequence"
+    },
+    "elapsed_seconds": 15.17,
+    "results": {
+      "data": {
+        "train_samples": 3680,
+        "test_samples": 920,
+        "sequence_length": 89,
+        "sequence_step": 2,
+        "standardization": {
+          "train_mean": -6.002750873565674,
+          "train_std": 245.2589569091797
+        },
+        "train_class_distribution": {
+          "non_seizure_0": 1840,
+          "seizure_1": 1840
+        },
+        "test_class_distribution": {
+          "non_seizure_0": 460,
+          "seizure_1": 460
+        }
+      },
+      "train_loss_history": [
+        0.6959,
+        0.6932,
+        0.6915,
+        0.691,
+        0.6852,
+        0.6659,
+        0.6222,
+        0.4903,
+        0.3707,
+        0.3045,
+        0.2508,
+        0.2485
+      ],
+      "train_final": {
+        "accuracy": 0.9511,
+        "sensitivity": 0.9424,
+        "specificity": 0.9598,
+        "f1": 0.9507,
+        "log_loss": 0.1933,
+        "confusion_matrix": {
+          "tn": 1766,
+          "fp": 74,
+          "fn": 106,
+          "tp": 1734
+        }
+      },
+      "test": {
+        "accuracy": 0.9413,
+        "sensitivity": 0.937,
+        "specificity": 0.9457,
+        "f1": 0.941,
+        "log_loss": 0.2056,
+        "confusion_matrix": {
+          "tn": 435,
+          "fp": 25,
+          "fn": 29,
+          "tp": 431
+        }
+      }
+    }
+  },
+  {
+    "config": {
+      "id": 8,
+      "hidden": 32,
+      "layers": 1,
+      "dropout": 0.2,
+      "lr": 0.0001,
+      "batch": 64,
+      "optimizer": "Adam",
+      "epochs": 15,
+      "activation": "tanh",
+      "sequence_step": 1,
+      "purpose": "Full sequence, low LR"
+    },
+    "elapsed_seconds": 16.73,
+    "results": {
+      "data": {
+        "train_samples": 3680,
+        "test_samples": 920,
+        "sequence_length": 178,
+        "sequence_step": 1,
+        "standardization": {
+          "train_mean": -6.002833366394043,
+          "train_std": 245.28280639648438
+        },
+        "train_class_distribution": {
+          "non_seizure_0": 1840,
+          "seizure_1": 1840
+        },
+        "test_class_distribution": {
+          "non_seizure_0": 460,
+          "seizure_1": 460
+        }
+      },
+      "train_loss_history": [
+        0.702,
+        0.6956,
+        0.6934,
+        0.6912,
+        0.6893,
+        0.6852,
+        0.6805,
+        0.6561,
+        0.5633,
+        0.4584,
+        0.4686,
+        0.5912,
+        0.5756,
+        0.4875,
+        0.6203
+      ],
+      "train_final": {
+        "accuracy": 0.6753,
+        "sensitivity": 0.3543,
+        "specificity": 0.9962,
+        "f1": 0.5218,
+        "log_loss": 0.6039,
+        "confusion_matrix": {
+          "tn": 1833,
+          "fp": 7,
+          "fn": 1188,
+          "tp": 652
+        }
+      },
+      "test": {
+        "accuracy": 0.6815,
+        "sensitivity": 0.3717,
+        "specificity": 0.9913,
+        "f1": 0.5386,
+        "log_loss": 0.5981,
+        "confusion_matrix": {
+          "tn": 456,
+          "fp": 4,
+          "fn": 289,
+          "tp": 171
+        }
+      }
+    }
+  },
+  {
+    "config": {
+      "id": 9,
+      "hidden": 16,
+      "layers": 1,
+      "dropout": 0.2,
+      "lr": 0.001,
+      "batch": 128,
+      "optimizer": "RMSprop",
+      "epochs": 10,
+      "activation": "tanh",
+      "sequence_step": 4,
+      "purpose": "Optimizer comparison"
+    },
+    "elapsed_seconds": 2.08,
+    "results": {
+      "data": {
+        "train_samples": 3680,
+        "test_samples": 920,
+        "sequence_length": 45,
+        "sequence_step": 4,
+        "standardization": {
+          "train_mean": -6.115911960601807,
+          "train_std": 245.20274353027344
+        },
+        "train_class_distribution": {
+          "non_seizure_0": 1840,
+          "seizure_1": 1840
+        },
+        "test_class_distribution": {
+          "non_seizure_0": 460,
+          "seizure_1": 460
+        }
+      },
+      "train_loss_history": [
+        0.6952,
+        0.6924,
+        0.6919,
+        0.6841,
+        0.6682,
+        0.6477,
+        0.5847,
+        0.5253,
+        0.5154,
+        0.4558
+      ],
+      "train_final": {
+        "accuracy": 0.887,
+        "sensitivity": 0.7821,
+        "specificity": 0.9918,
+        "f1": 0.8737,
+        "log_loss": 0.3908,
+        "confusion_matrix": {
+          "tn": 1825,
+          "fp": 15,
+          "fn": 401,
+          "tp": 1439
+        }
+      },
+      "test": {
+        "accuracy": 0.875,
+        "sensitivity": 0.7652,
+        "specificity": 0.9848,
+        "f1": 0.8596,
+        "log_loss": 0.3997,
+        "confusion_matrix": {
+          "tn": 453,
+          "fp": 7,
+          "fn": 108,
+          "tp": 352
+        }
+      }
+    }
+  },
+  {
+    "config": {
+      "id": 10,
+      "hidden": 32,
+      "layers": 2,
+      "dropout": 0.2,
+      "lr": 0.0005,
+      "batch": 128,
+      "optimizer": "RMSprop",
+      "epochs": 12,
+      "activation": "relu",
+      "sequence_step": 2,
+      "purpose": "Two-layer ReLU comparison"
+    },
+    "elapsed_seconds": 38.05,
+    "results": {
+      "data": {
+        "train_samples": 3680,
+        "test_samples": 920,
+        "sequence_length": 89,
+        "sequence_step": 2,
+        "standardization": {
+          "train_mean": -6.002750873565674,
+          "train_std": 245.2589569091797
+        },
+        "train_class_distribution": {
+          "non_seizure_0": 1840,
+          "seizure_1": 1840
+        },
+        "test_class_distribution": {
+          "non_seizure_0": 460,
+          "seizure_1": 460
+        }
+      },
+      "train_loss_history": [
+        0.559,
+        0.246,
+        0.2058,
+        0.2862,
+        0.1881,
+        0.1542,
+        0.177,
+        0.1553,
+        0.2295,
+        0.1617,
+        0.1533,
+        0.1531
+      ],
+      "train_final": {
+        "accuracy": 0.9563,
+        "sensitivity": 0.9614,
+        "specificity": 0.9511,
+        "f1": 0.9565,
+        "log_loss": 0.1346,
+        "confusion_matrix": {
+          "tn": 1750,
+          "fp": 90,
+          "fn": 71,
+          "tp": 1769
+        }
+      },
+      "test": {
+        "accuracy": 0.9359,
+        "sensitivity": 0.9565,
+        "specificity": 0.9152,
+        "f1": 0.9372,
+        "log_loss": 0.1631,
+        "confusion_matrix": {
+          "tn": 421,
+          "fp": 39,
+          "fn": 20,
+          "tp": 440
+        }
+      }
+    }
+  }
+]

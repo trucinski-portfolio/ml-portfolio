@@ -1,0 +1,49 @@
+# macOS / editor noise
+.DS_Store
+._*
+*.swp
+*.swo
+*~
+
+# Local shells / notebooks / runtime caches
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Virtual environments and local env files
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Local assistant/tooling files
+CLAUDE.md
+.claude/
+
+# Assignment prompt / instructor-provided PDF
+CS722_Fall2026_Assignment3.pdf
+
+# Generated reports / submission archives
+Rucinski_Assignment3.docx
+Rucinski_Assignment3.pdf
+Rucinski_Assignment3.zip
+*.docx
+*.pdf
+*.zip
+
+# Logs and scratch outputs
+*.log
+*.tmp
+*.bak
+*.out
+
+# Earlier or quick/debug experiment outputs
+binary_results_quick.json
+results.json
